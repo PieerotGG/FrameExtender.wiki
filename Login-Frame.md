@@ -45,5 +45,4 @@ public class YourClass extends LoginFrame {
             Object selectedValue = this.choiceBox.getValue();
         }
     }
-}
-`
+}`
