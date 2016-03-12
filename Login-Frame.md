@@ -3,11 +3,8 @@
 To use the LoginFrame framework, create a class extended of LoginFrame:
 
 `
-Code:
 public class YourClass extends LoginFrame {
-
     private String[] args;
-
     public YourClass(String[] args){
         this.args = args;
         create();
@@ -15,29 +12,23 @@ public class YourClass extends LoginFrame {
         setLangs();
         setDimension(300D, 160D);
     }
-
     public void create(){
         this.show(this.args);
     }
-
     public void setTitle(String title){
         this.name = title;
     }
-
     public void setLangs(){
         this.choiceBox.getItems().addAll("Français", "English", "Espanol");
         this.choiceBox.setValue("Français");
     }
-
     public void setDimension(Double width, Double height){
         this.widht = width;
         this.height = height;
     }
-
     public static void main(String[] args){
         new YourClass(args);
     }
-
     @Override
     public void handle(ActionEvent event) {
         if(event.getSource() == this.loginButton){
@@ -51,5 +42,5 @@ public class YourClass extends LoginFrame {
             Object selectedValue = this.choiceBox.getValue();
         }
     }
-    }
+}
 `
