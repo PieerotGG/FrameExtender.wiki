@@ -2,8 +2,7 @@
 
 To use the LoginFrame framework, create a class extended of LoginFrame:
 
-`Le code :
-
+'
 public class YourClass extends LoginFrame {
 
     private String[] args;
