@@ -3,7 +3,7 @@
 To use the LoginFrame framework, create a class extended of LoginFrame:
 
 '
-public class YourClass extends LoginFrame {
+    public class YourClass extends LoginFrame {
     
         private String[] args;
     
@@ -60,7 +60,8 @@ public class YourClass extends LoginFrame {
         setTitle("Your title");
         setLangs();
         setDimension(300D, 160D);
-    }`
+    }
+`
 
 2. Create the frame:
 `public void create(){
