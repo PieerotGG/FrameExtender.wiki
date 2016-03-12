@@ -56,7 +56,6 @@ public class YourClass extends LoginFrame {
 1. Call all the methods:
 `
     public YourClass(String[] args){
-
         this.args = args;
         create();
         setTitle("Your title");
