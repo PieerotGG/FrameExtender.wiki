@@ -3,7 +3,8 @@
 To use the LoginFrame framework, create a class extended of LoginFrame:
 
 `
-    public class YourClass extends LoginFrame {
+Code:
+public class YourClass extends LoginFrame {
 
     private String[] args;
 
