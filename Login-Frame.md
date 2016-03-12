@@ -4,14 +4,23 @@ To use the LoginFrame framework, create a class extended of LoginFrame:
 
 `
 public class YourClass extends LoginFrame {
+
     private String[] args;
+
     public YourClass(String[] args){
+
         this.args = args;
+
         create();
+
         setTitle("Your title");
+
         setLangs();
+
         setDimension(300D, 160D);
+
     }
+
     public void create(){
         this.show(this.args);
     }
