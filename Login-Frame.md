@@ -44,9 +44,11 @@ To use the LoginFrame framework, create a class extended of LoginFrame:
             Object selectedValue = this.choiceBox.getValue();
         }
     }
-}`
+}
 
-1. Call all method:
+`
+
+1. Call all the methods:
 `public YourClass(String[] args){
         this.args = args;
         create();
